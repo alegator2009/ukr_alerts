@@ -1,0 +1,9 @@
+{
+  "schema": 2,
+  "profile": "45d6b8f70831",
+  "version": "0.1.9",
+  "build": 10,
+  "size": 1047952,
+  "sha256": "30cf7f9d7e5013dc60d7f81d1e0bf4e86bcc3ceea2481f91ec99d22a41eaca62",
+  "signature": "c64ef9a3df341b47c66ce140844af43f18dbf0417155aff229d856eea252660cbcb7171f413324bfd0f9a06dd6abbc2bf18ce1b36228de78a4fcad25d9ba1bf3"
+}
